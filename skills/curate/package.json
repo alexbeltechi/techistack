@@ -5,6 +5,6 @@
   "description": "Prepare a curated selection: web-sized, high-quality copies in a new _curate folder. Read-only on sources.",
   "dependencies": {
     "pdf-lib": "^1.17.1",
-    "sharp": "^0.35.5"
+    "sharp": "^0.35.6"
   }
 }
